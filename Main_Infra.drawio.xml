@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" pages="4">
+  <diagram id="tMJJXB5hHovu0B-q0I1R" name=" Computer Section">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-5" target="yAqp-4b4OCHp5UxNqJEl-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-5" value="&lt;h1&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Accounting Manager&lt;/font&gt;&lt;/h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Rattana&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#66FFFF;" vertex="1" parent="1">
+          <mxGeometry x="440" y="30" width="290" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-6" target="JsjMVIuZzIOMUHlw8ns--3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-6" target="JsjMVIuZzIOMUHlw8ns--1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-6" value="&lt;h1&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Computer Section Manager&lt;/font&gt;&lt;/h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Phuritchaya&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#99FFFF;" vertex="1" parent="1">
+          <mxGeometry x="465" y="180" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-8" target="yAqp-4b4OCHp5UxNqJEl-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-8" value="&lt;h2&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Senior System Admin&lt;/font&gt;&lt;/h2&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Thana (Leader)&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;" vertex="1" parent="1">
+          <mxGeometry x="190" y="340" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-9" target="yAqp-4b4OCHp5UxNqJEl-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-9" value="&lt;h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Senior System Analysis&lt;/font&gt;&lt;/h1&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Chaiyaporn (Leader)&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;" vertex="1" parent="1">
+          <mxGeometry x="770" y="340" width="190" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-10" target="yAqp-4b4OCHp5UxNqJEl-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-10" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 14px;&quot;&gt;Senior System Admin&lt;/font&gt;&lt;/h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Pawat&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;" vertex="1" parent="1">
+          <mxGeometry x="190" y="480" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-11" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 14px;&quot;&gt;System Admin (SBK)&lt;/font&gt;&lt;/h1&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Atipak&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFB366;" vertex="1" parent="1">
+          <mxGeometry x="190" y="620" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="yAqp-4b4OCHp5UxNqJEl-12" target="yAqp-4b4OCHp5UxNqJEl-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-12" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 14px;&quot;&gt;Senior System Analysis&lt;/font&gt;&lt;/h1&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Kritsada&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Back End)&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;" vertex="1" parent="1">
+          <mxGeometry x="770" y="480" width="190" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yAqp-4b4OCHp5UxNqJEl-13" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;border-color: var(--border-color); font-size: 14px;&quot;&gt;Senior System Analysis&lt;/font&gt;&lt;/h1&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;K. Somjet&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Front End)&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;" vertex="1" parent="1">
+          <mxGeometry x="770" y="620" width="190" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--1" value="&lt;h1&gt;Infrastructure Team&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="300" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="JsjMVIuZzIOMUHlw8ns--3" value="&lt;h1&gt;Development Team&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="300" width="270" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ey3huLcWJzTQ_Xk5PiP3" name="Infrastructure">
+    <mxGraphModel dx="1414" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wvJrKsQJytVTIjDs0Ec8-7" parent="1" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;fontSize=14;strokeColor=#d79b00;verticalAlign=top;" value="&lt;font color=&quot;#ff8000&quot; style=&quot;font-size: 20px;&quot;&gt;Seacon Bangkae&lt;/font&gt;" vertex="1">
+          <mxGeometry height="330" width="250" x="721" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TKdzeG-tD5bjFtc-OWEa-5" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF3399;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.reverse_proxy;" value="&lt;span style=&quot;font-size: 16px;&quot;&gt;Windows Server 2012&lt;br&gt;Reverse Proxy Server&lt;br&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60.5" width="30" x="96" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="a1XyAr5tJpcaCdYDHH8M-3" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#e51400;strokeColor=#B20000;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.firewall;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;Watchguard Appliance&lt;br&gt;Model : M470&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="85" x="61" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="-R4lkd5ovUt00A65_M_M-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;fontSize=14;strokeColor=#b85450;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;CS Lox (AIS)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="190" x="16" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wvJrKsQJytVTIjDs0Ec8-1" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_ghosted;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font color=&quot;#ff8000&quot;&gt;Active Directory (RODC)&lt;br&gt;DHCP + DNS&lt;/font&gt;&lt;br&gt;Watchguard Auth. Gateway&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="30" x="831" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="wWG0Gely_pSTem6NuGRN-1" edge="1" parent="1" source="wvJrKsQJytVTIjDs0Ec8-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="D_0uSEeDQRjR1rrWRcM3-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wvJrKsQJytVTIjDs0Ec8-4" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.exchange_hub_transport_server_role;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Mail Gateway&lt;br&gt;Secure Mail&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="40" x="91" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="wvJrKsQJytVTIjDs0Ec8-6" connectable="0" parent="1" style="group;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" value="" vertex="1">
+          <mxGeometry height="330" width="420" x="231" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-2" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="MPLS" vertex="1">
+          <mxGeometry height="40" width="70" x="651" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-5" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="" vertex="1">
+          <mxGeometry height="15" width="70" x="972" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-11" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;rotation=-90;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="" vertex="1">
+          <mxGeometry height="17.5" width="70" x="72.25" y="493.75" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-15" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#0050ef;strokeColor=#001DBC;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=-40;" value="" vertex="1">
+          <mxGeometry height="210" width="25" x="986" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-20" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;rotation=-90;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="" vertex="1">
+          <mxGeometry height="11.87" width="102.5" x="56.94" y="272.82" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 18px;&quot;&gt;Private Link&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="37.44" y="258.75" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-2" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#0050ef;strokeColor=#001DBC;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=70;" value="" vertex="1">
+          <mxGeometry height="288.99" width="27.55" x="274.28" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-3" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#0050ef;strokeColor=#001DBC;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=0;" value="" vertex="1">
+          <mxGeometry height="210" width="25" x="1076" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-6" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="55" width="125" x="390" y="198.89" as="geometry" />
+        </mxCell>
+        <mxCell id="pbmaa5VSIshgQgINk_vW-19" parent="17ClgXf6-apE7sUk9mKU-6" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;outlineConnect=0;verticalAlign=top;align=center;shape=mxgraph.office.clouds.cloud;" value="" vertex="1">
+          <mxGeometry height="55" width="125" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-4" parent="17ClgXf6-apE7sUk9mKU-6" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 20px;&quot;&gt;CAT&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="60" x="32.5" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-7" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="55" width="125" x="866" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-8" parent="17ClgXf6-apE7sUk9mKU-7" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;outlineConnect=0;verticalAlign=top;align=center;shape=mxgraph.office.clouds.cloud;" value="" vertex="1">
+          <mxGeometry height="55" width="125" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-9" parent="17ClgXf6-apE7sUk9mKU-7" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 21px;&quot;&gt;NT&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="50" x="37.5" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-10" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="55" width="125" x="1026" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-11" parent="17ClgXf6-apE7sUk9mKU-10" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;outlineConnect=0;verticalAlign=top;align=center;shape=mxgraph.office.clouds.cloud;" value="" vertex="1">
+          <mxGeometry height="55" width="125" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-12" parent="17ClgXf6-apE7sUk9mKU-10" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 20px;&quot;&gt;CAT&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="60" x="32.5" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-19" parent="1" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;fontSize=14;strokeColor=#d79b00;verticalAlign=top;" value="" vertex="1">
+          <mxGeometry height="135.5" width="250" x="721" y="664.5" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-20" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#6c8ebf;verticalAlign=top;" value="" vertex="1">
+          <mxGeometry height="135.5" width="420" x="231" y="664.5" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-21" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.workstation_pc;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;250 Client&lt;/font&gt;&lt;br&gt;Windows 11,10&lt;br&gt;Windows 7, XP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="30" x="279.58000000000004" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="BJpEZAcbQlHnXdCghpgK-1" edge="1" parent="1" source="17ClgXf6-apE7sUk9mKU-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wvJrKsQJytVTIjDs0Ec8-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17ClgXf6-apE7sUk9mKU-22" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.workstation_pc;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;120 Client&lt;/font&gt;&lt;br&gt;Windows 11,10&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows 7, XP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="30" x="831" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="a1XyAr5tJpcaCdYDHH8M-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#6c8ebf;verticalAlign=top;" value="&lt;font color=&quot;#3333ff&quot; style=&quot;font-size: 20px;&quot;&gt;Seacon Square&lt;/font&gt;" vertex="1">
+          <mxGeometry height="330" width="420" x="231" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TKdzeG-tD5bjFtc-OWEa-1" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_blue;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Windows Server 2008 R2&lt;br&gt;&lt;font style=&quot;font-size: 16px;&quot; color=&quot;#ff8000&quot;&gt;Active Directory&lt;/font&gt; &lt;font style=&quot;font-size: 16px;&quot; color=&quot;#ff8000&quot;&gt;+ &lt;br&gt;DHCP + DNS&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="28.636363636363637" x="316.9090909090909" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="TKdzeG-tD5bjFtc-OWEa-2" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_ghosted;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot; color=&quot;#ff8000&quot;&gt;Active Directory (RODC)&lt;/font&gt;&lt;br&gt;Kasperky Server&lt;br&gt;Watchguard Auth. Gateway&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="28.636363636363637" x="517.3636363636364" y="504" as="geometry" />
+        </mxCell>
+        <mxCell id="TKdzeG-tD5bjFtc-OWEa-3" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#949400;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.application_server_blue;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot; color=&quot;#949400&quot;&gt;File Share&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="28.636363636363637" x="316.9090909090909" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TKdzeG-tD5bjFtc-OWEa-4" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#0000FF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.exchange_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot; color=&quot;#0000ff&quot;&gt;Microsoft Exchange &lt;br&gt;Server 2010&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="38.18181818181818" x="517.3636363636364" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="nDW5ALNzKRGF6a8Zn65L-1" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.phone_voip;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Cisco Digital &lt;br&gt;Phone System&lt;/font&gt;" vertex="1">
+          <mxGeometry height="29" width="37" x="390" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="J0Ka_UjhhSd1SMosWYMG-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 36px; background-color: rgb(0, 0, 255);&quot;&gt;Infrastructure Diagram&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="380" x="411" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="J0Ka_UjhhSd1SMosWYMG-3" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.fax;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Fax Server&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="40" x="489.99999999999994" y="689" as="geometry" />
+        </mxCell>
+        <mxCell id="J0Ka_UjhhSd1SMosWYMG-6" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#e51400;strokeColor=#B20000;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.firewall;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;Watchguard Appliance&lt;br&gt;Model : M370&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="85" x="1046" y="352.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WnriZRbuvJL58fB_YrbL-1" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="" vertex="1">
+          <mxGeometry height="15" width="84" x="146" y="367.5" as="geometry" />
+        </mxCell>
+        <mxCell id="D_0uSEeDQRjR1rrWRcM3-3" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="55" width="125" x="385" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="D_0uSEeDQRjR1rrWRcM3-4" parent="D_0uSEeDQRjR1rrWRcM3-3" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;outlineConnect=0;verticalAlign=top;align=center;shape=mxgraph.office.clouds.cloud;" value="" vertex="1">
+          <mxGeometry height="55" width="125" as="geometry" />
+        </mxCell>
+        <mxCell id="D_0uSEeDQRjR1rrWRcM3-5" parent="D_0uSEeDQRjR1rrWRcM3-3" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 20px;&quot;&gt;AIS&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="60" x="32.5" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="D_0uSEeDQRjR1rrWRcM3-6" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#0050ef;strokeColor=#001DBC;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=90;" value="" vertex="1">
+          <mxGeometry height="164.5" width="27.55" x="282.03" y="47.76" as="geometry" />
+        </mxCell>
+        <mxCell id="klMGhwzSeiVH4TV3XTrL-1" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.mainframe;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;AS400&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="58" x="572" y="683" as="geometry" />
+        </mxCell>
+        <mxCell id="uPaw_bb10pKnTAl2e3QC-1" parent="1" style="fontColor=#ffffff;verticalAlign=top;verticalLabelPosition=bottom;labelPosition=center;align=center;html=1;outlineConnect=0;fillColor=#0050ef;strokeColor=#001DBC;gradientDirection=north;strokeWidth=2;shape=mxgraph.networks.comm_link;rotation=70;" value="" vertex="1">
+          <mxGeometry height="288.99" width="27.55" x="249.99721271477094" y="100.00000000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="uPaw_bb10pKnTAl2e3QC-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="56" width="125" x="386.717212714771" y="143.89" as="geometry" />
+        </mxCell>
+        <mxCell id="uPaw_bb10pKnTAl2e3QC-3" parent="uPaw_bb10pKnTAl2e3QC-2" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;outlineConnect=0;verticalAlign=top;align=center;shape=mxgraph.office.clouds.cloud;" value="" vertex="1">
+          <mxGeometry height="55" width="125" as="geometry" />
+        </mxCell>
+        <mxCell id="uPaw_bb10pKnTAl2e3QC-4" parent="uPaw_bb10pKnTAl2e3QC-2" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;b&gt;&lt;font color=&quot;#0000ff&quot; style=&quot;font-size: 20px;&quot;&gt;NT&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="50" x="37.5" y="15" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Server Detail by IP" id="e3a06f82-3646-2815-327d-82caf3d4e204">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="0" tooltips="0" connect="0" arrows="0" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" style=";html=1;" />
+        <mxCell id="1" parent="0" style=";html=1;" />
+        <mxCell id="srP6H4zU47jB7-4dpqq--3" parent="1" style="whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontSize=14;strokeColor=#006EAF;verticalAlign=top;fontColor=#ffffff;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 24px; background-color: rgb(27, 161, 226);&quot;&gt;Seacon Square&lt;/font&gt;" vertex="1">
+          <mxGeometry height="789" width="500" x="4" y="-2448" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-30" parent="1" style="verticalLabelPosition=bottom;sketch=0;aspect=fixed;html=1;verticalAlign=top;strokeColor=#2D7600;align=center;outlineConnect=0;shape=mxgraph.citrix.database_server;fillColor=#0000FF;fontColor=#ffffff;" value="&lt;font color=&quot;#080808&quot; style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;AS400 (3)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="53" width="47.11" x="76" y="-1744" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-14" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Harddrive_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCN (12)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="59" x="234" y="-1747" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-16" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Harddrive_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerHR (15)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="60" x="389" y="-1740" as="geometry" />
+        </mxCell>
+        <mxCell id="6a7d8f32e03d9370-61" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FA6800;fontSize=14;strokeColor=#DE6F00;verticalAlign=top;fontColor=#000000;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 24px; background-color: rgb(250, 104, 0);&quot;&gt;Seacon Bangkae&lt;/font&gt;" vertex="1">
+          <mxGeometry height="791" width="464" x="700" y="-2450" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-26" parent="1" style="whiteSpace=wrap;html=1;fillColor=#FFD470;gradientColor=none;fontSize=14;strokeColor=default;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix-DR&lt;/font&gt;" vertex="1">
+          <mxGeometry height="251" width="255" x="899" y="-2399" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-27" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SBKServerSEC (File Share) (8)&lt;br&gt;&lt;br&gt;SBKServerADM (ASM+Anti) (9)&lt;br&gt;&lt;br&gt;SBKServerAD (RODC) (SSO) (10)&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#fa6800&quot;&gt;Nakivo-Transporter (23)&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="146" width="263" x="904.002962962963" y="-2357.9990909090907" as="geometry" />
+        </mxCell>
+        <mxCell id="Ot0SVwwpsnjCcPgCKxmc-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 24px; background-color: rgb(0, 127, 255);&quot;&gt;...Server Detail...&lt;/font&gt;" vertex="1">
+          <mxGeometry height="41" width="197" x="504" y="-2477" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-32" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VMWare&lt;/font&gt;" vertex="1">
+          <mxGeometry height="184" width="180" x="709" y="-2138" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-33" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Server_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SBKServerVM (21)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="38.47" width="84.23" x="756" y="-2096" as="geometry" />
+        </mxCell>
+        <mxCell id="lELY3E31FSSVmIzPMcDk-10" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Monitor_Tower_128x128.png" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SBKServerLog (31)&lt;br&gt;Backup K:&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="43" x="894" y="-1767" as="geometry" />
+        </mxCell>
+        <mxCell id="lWHlQanLdrCHBO53gcGE-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="256" width="472.28" x="20" y="-2412" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-1" parent="lWHlQanLdrCHBO53gcGE-2" style="whiteSpace=wrap;html=1;fillColor=#FFD470;gradientColor=none;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix-DC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="254" width="268.28" x="204" y="2" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-10" parent="lWHlQanLdrCHBO53gcGE-2" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;SDCServerDC (Exchange) (2)&lt;br&gt;SDCServerADD (File Share) (7)&lt;br&gt;SDCServerSEC (ASM) (8)&lt;br&gt;SDCServerAD (10)&lt;br&gt;SDCServerAD2 (Anti+SSO) (11)&lt;br&gt;&lt;font color=&quot;#fa6800&quot;&gt;Nakivo-Transporter (22)&lt;/font&gt;&lt;br&gt;SDCServerK2App (51)&lt;br&gt;SDCServerK2SQL (52)&lt;br&gt;SDCServerK2FN (53)&lt;br&gt;SDCServerK2Dev (54)&lt;br&gt;SDCServerRV (172.30.1.1)&lt;/font&gt;&lt;div&gt;&lt;font size=&quot;3&quot;&gt;n8n-Server (77)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="216" width="219" x="212.00122807017544" y="25.99896749809477" as="geometry" />
+        </mxCell>
+        <mxCell id="6a7d8f32e03d9370-57" parent="lWHlQanLdrCHBO53gcGE-2" style="whiteSpace=wrap;html=1;fillColor=#FFD470;gradientColor=none;fontSize=14;strokeColor=default;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix Prism (70)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="255" width="195.96" as="geometry" />
+        </mxCell>
+        <mxCell id="qM9qCHJymHxcy3kG7GWv-20" parent="lWHlQanLdrCHBO53gcGE-2" style="pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.server_nutanix;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;Nutanix-Node 1 (130)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="54" x="72" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-9" parent="lWHlQanLdrCHBO53gcGE-2" style="pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.server_nutanix;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;Nutanix-Node 2 (131)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="38" width="54" x="72" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-10" parent="lWHlQanLdrCHBO53gcGE-2" style="pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.server_nutanix;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;Nutanix-Node 3 (132)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="41" width="59" x="72" y="181" as="geometry" />
+        </mxCell>
+        <mxCell id="lELY3E31FSSVmIzPMcDk-1" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(204, 255, 204);&quot;&gt;VM Player&lt;/font&gt;" vertex="1">
+          <mxGeometry height="153" width="180" x="709" y="-1944" as="geometry" />
+        </mxCell>
+        <mxCell id="lELY3E31FSSVmIzPMcDk-2" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Monitor_Tower_128x128.png" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SBK019 (220)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="54.37" width="65.38" x="766" y="-1901" as="geometry" />
+        </mxCell>
+        <mxCell id="lELY3E31FSSVmIzPMcDk-5" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px; background-color: rgb(204, 255, 204);&quot;&gt;VM Guest&lt;/font&gt;" vertex="1">
+          <mxGeometry height="152.21" width="254" x="899" y="-1944" as="geometry" />
+        </mxCell>
+        <mxCell id="lELY3E31FSSVmIzPMcDk-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=#d5e8d4;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font color=&quot;#fa6800&quot;&gt;XPVM221 (221)&lt;br&gt;&lt;br&gt;XPVM222 (222)&lt;br&gt;&lt;br&gt;XPVMPDC (223)&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="108" width="139" x="908" y="-1907.9958208955222" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-36" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px; background-color: rgb(0, 255, 255);&quot;&gt;VM Guest&lt;/font&gt;" vertex="1">
+          <mxGeometry height="184" width="256" x="898" y="-2138" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-37" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Dimension Server (14)&lt;br&gt;&lt;br&gt;Nakivo Backup (22)&lt;br&gt;&lt;br&gt;Sangfor Server (24)&lt;br&gt;&lt;font color=&quot;#fa6800&quot;&gt;&lt;br&gt;Witness_VM for Nutanix (100)&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="146" width="231" x="905.9973966648761" y="-2107.0019639378957" as="geometry" />
+        </mxCell>
+        <mxCell id="lWHlQanLdrCHBO53gcGE-3" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="251" width="180" x="710" y="-2398" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-14" parent="lWHlQanLdrCHBO53gcGE-3" style="whiteSpace=wrap;html=1;fillColor=#FFD470;gradientColor=none;fontSize=14;strokeColor=#3333FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix Prism (70)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="251" width="180" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-16" parent="lWHlQanLdrCHBO53gcGE-3" style="pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.server_nutanix;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;NTNX-SBK1 (130)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="53" width="54" x="64.0038461538461" y="44.00014084507029" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-17" parent="lWHlQanLdrCHBO53gcGE-3" style="pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.server_nutanix;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;NTNX-SBK2 (131)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46.72" width="57" x="61.0038461538461" y="140.0001408450703" as="geometry" />
+        </mxCell>
+        <mxCell id="Y1uvxAWXFL5PrTLdM9k1-1" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.twoWayArrow;dy=0.65;dx=22;fillColor=#007FFF;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Link-MPLS&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="192" x="506" y="-2214" as="geometry" />
+        </mxCell>
+        <mxCell id="_zIDrO7UukjFvjR4vRmc-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VMWare&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="197" x="20" y="-1864" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-19" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Harddrive_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerDev (16)&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="53" x="78" y="-1834" as="geometry" />
+        </mxCell>
+        <mxCell id="_zIDrO7UukjFvjR4vRmc-6" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VM Guest&lt;/font&gt;" vertex="1">
+          <mxGeometry height="112" width="266" x="225" y="-1864" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-3" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VM Guest&lt;/font&gt;" vertex="1">
+          <mxGeometry height="280" width="266.9437943110958" x="225.05620568890404" y="-2151" as="geometry" />
+        </mxCell>
+        <mxCell id="dVgW7tI8P1cgsSVDDtgJ-9" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerWF (6)&lt;br&gt;Nakivo Backup (21)&lt;br&gt;Sangfor Server (23)&lt;br&gt;Dimension Server (48)&lt;br&gt;&lt;font color=&quot;#fa6800&quot;&gt;Win7-1 (71)&lt;br&gt;Win7-2 (72)&lt;br&gt;XPVM213 (213)&lt;br&gt;XPVM214 (214)&lt;br&gt;XPVM215 (215)&lt;br&gt;XPVM216 (216)&lt;/font&gt;&lt;br&gt;SDCServerCUCM2 (xx.x.190.12)&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;SDCServerRIM2&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="242" width="253" x="233.13399591191967" y="-2124.9986506763667" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-26" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;fontSize=14;strokeColor=#0000FF;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VMWare VCenter (20)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="280" width="197.97557017169214" x="19" y="-2150" as="geometry" />
+        </mxCell>
+        <mxCell id="qM9qCHJymHxcy3kG7GWv-27" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Server_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerVM1 (41)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="52.65" width="55.55436918083198" x="91.72571965490732" y="-2121" as="geometry" />
+        </mxCell>
+        <mxCell id="zK_iO4a1-EviWIoI6iSN-31" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Server_128x128.png;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerVM2 (42)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36.65" width="57.57452806013495" x="91.72571965490732" y="-2031" as="geometry" />
+        </mxCell>
+        <mxCell id="P9pnbppKkryWmf6JLtHB-3" parent="1" style="sketch=0;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.databases.database_mini_2;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SAN Storage&lt;br&gt;For VMWare&lt;/span&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="50.50397198257453" x="93.7458785342103" y="-1960" as="geometry" />
+        </mxCell>
+        <mxCell id="_zIDrO7UukjFvjR4vRmc-7" parent="1" style="text;html=1;align=left;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font color=&quot;#fa6800&quot;&gt;XPVM210 (210)&lt;br&gt;XPVM211 (211)&lt;br&gt;XPVM212 (212)&lt;/font&gt;&lt;br&gt;WebDev (4)&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="89" width="132" x="236.00399591191967" y="-1843.9986506763667" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Server Detail by Function" id="qpl1_d2UT_iZzx4FsEEJ">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1.5" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-0" style=";html=1;" />
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-1" parent="oInioTeXA1Uq_Kyx9yzp-0" style=";html=1;" />
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-2" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#fa6800;fontSize=14;strokeColor=#C73500;verticalAlign=top;fontColor=#000000;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 25px;&quot;&gt;&lt;b style=&quot;background-color: rgb(250, 104, 0);&quot;&gt;Seacon&amp;nbsp; Bangkae&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1130" width="810" x="910" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;fontSize=14;strokeColor=#82b366;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix&lt;/font&gt;" vertex="1">
+          <mxGeometry height="430" width="770" x="930" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#1BA1E2;fontSize=14;strokeColor=#1BA1E2;verticalAlign=top;fontColor=#ffffff;" value="&lt;font color=&quot;#ffffff&quot; style=&quot;font-size: 25px;&quot;&gt;&lt;b style=&quot;background-color: rgb(27, 161, 226);&quot;&gt;Seacon Square&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1130" width="846.5" x="13.5" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-5" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;fontSize=14;strokeColor=#82b366;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px; background-color: rgb(255, 255, 0);&quot;&gt;Nutanix&lt;/font&gt;" vertex="1">
+          <mxGeometry height="640" width="801.5" x="38.5" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="oInioTeXA1Uq_Kyx9yzp-52" parent="oInioTeXA1Uq_Kyx9yzp-1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="&lt;font style=&quot;background-color: rgb(0, 0, 255);&quot; color=&quot;#ffffff&quot;&gt;...Server Detail by Feature...&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="321" x="730" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="wF2E9iLCg5dg5rx-v3LN-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_blue;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServer&lt;font color=&quot;#ff8000&quot;&gt;AD&lt;/font&gt;&lt;/span&gt;&lt;br&gt;Windows Server 2008 R2&lt;br&gt;&lt;font color=&quot;#ff8000&quot;&gt;Active Directory&lt;/font&gt; &lt;font color=&quot;#ff8000&quot;&gt;+ DHCP + DNS&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="wF2E9iLCg5dg5rx-v3LN-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_ghosted;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServer&lt;/span&gt;&lt;font style=&quot;background-color: rgb(255, 255, 255);&quot; color=&quot;#ff8000&quot;&gt;AD2&lt;/font&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font color=&quot;#ff8000&quot;&gt;Active Directory (RODC)&lt;/font&gt;&lt;br&gt;Kasperky Server&lt;br&gt;Watchguard Authen Gateway&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="424.25" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="wF2E9iLCg5dg5rx-v3LN-4" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF8000;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.active_directory_federation_services_server_ghosted;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SBKServer&lt;font color=&quot;#ff8000&quot;&gt;AD&lt;/font&gt;&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font color=&quot;#ff8000&quot;&gt;Active Directory (RODC)&lt;br&gt;DHCP + DNS&lt;/font&gt;&lt;br&gt;Watchguard Authen Gateway&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="30" x="1540" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3Hi82TE92Is23MXnKGMa-2" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#949400;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.application_server_blue;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerADD&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font color=&quot;#949400&quot;&gt;File Share&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="424.25" y="168.75" as="geometry" />
+        </mxCell>
+        <mxCell id="3Hi82TE92Is23MXnKGMa-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#949400;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.domain_controller;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerSEC&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2012 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;ASM&amp;nbsp; (Acer Agent)&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="30" x="676.75" y="168.75" as="geometry" />
+        </mxCell>
+        <mxCell id="3Hi82TE92Is23MXnKGMa-7" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#0000FF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.exchange_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerDC&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;font color=&quot;#0000ff&quot;&gt;Microsoft Exchange Server 2010&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="170" y="168.75" as="geometry" />
+        </mxCell>
+        <mxCell id="IH1FV3R9Xx4oMdMxyrPa-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;fontSize=14;strokeColor=#d6b656;verticalAlign=top;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Physical Server&lt;/font&gt;" vertex="1">
+          <mxGeometry height="190" width="801.5" x="38.5" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="CrkHBydM5Oun9013KmeV-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF3399;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.reverse_proxy;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;SDCServerRV&lt;/font&gt;&lt;br style=&quot;border-color: var(--border-color); font-size: 16px;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;Windows Server 2012&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60.5" width="30" x="421.75" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="CrkHBydM5Oun9013KmeV-1" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.physical_host;fillColor=#3333FF;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerDev&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2012&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;VMWare Player&lt;/font&gt;" vertex="1">
+          <mxGeometry height="67" width="25" x="395" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-5" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#009900;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px; background-color: rgb(255, 255, 255);&quot;&gt;SDCServerK2FN&lt;/font&gt;&lt;br style=&quot;border-color: var(--border-color); font-size: 16px;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;Windows Server 2012 R2&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color); font-size: 16px;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;SQL Server 2008 R2 , SQL 2014&lt;/span&gt;" vertex="1">
+          <mxGeometry height="65" width="30" x="676.75" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-6" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#009900;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerK2Dev&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2012 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;SQL Server 2008 R2 ,2012, SQL2014&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="170" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-7" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#009900;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerK2SQL&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2012 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;SQL Server 2008 R2,SQL 2014&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="30" x="690" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-8" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#3333FF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCN&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;span style=&quot;border-color: var(--border-color);&quot;&gt;Microsoft SQL Server 2008 R2&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="40" x="151.75" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-9" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#009900;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerK2App&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;/font&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;Windows Server 2012 R2&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color); font-size: 16px;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;SQL Server 2008 R2&lt;/span&gt;" vertex="1">
+          <mxGeometry height="65" width="30" x="420" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="BypBQ1wFaB6Xecjhn2-F-12" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#3333FF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.sql_server;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerHR&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2012&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;&lt;span style=&quot;border-color: var(--border-color);&quot;&gt;Microsoft SQL Server 2012&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="40" x="650" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="BIrWofNjkQ4ZFgAKlenc-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Nakivo-Transporter&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="170" y="640.5" as="geometry" />
+        </mxCell>
+        <mxCell id="bChjutiupKzz3-H4cu0z-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;fontSize=14;strokeColor=#d79b00;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VMware&lt;/font&gt;" vertex="1">
+          <mxGeometry height="210" width="801.5" x="38.5" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="bChjutiupKzz3-H4cu0z-1" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#FF99FF;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.windows_router;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SDCServerWF&lt;/span&gt;&lt;br&gt;Windows Server 2003&lt;br&gt;SQL Server 2008&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="46" x="124" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="bChjutiupKzz3-H4cu0z-2" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Nakivo-Backup&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="330" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="bChjutiupKzz3-H4cu0z-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Sangfor Server&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="520" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="bChjutiupKzz3-H4cu0z-4" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Dimension Server&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="680" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-1" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#949400;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.domain_controller;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SBKServerSEC&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;File Share&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="30" x="1040" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-3" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#949400;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.domain_controller;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SBKServerADM&lt;/span&gt;&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;Windows Server 2008 R2&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;ASM&amp;nbsp; (Acer Agent)&lt;br&gt;Kaspersky Server&lt;br&gt;SQL Server 2008, 2014&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="30" x="1300" y="207.5" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-6" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Nakivo-Transporter&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="1040" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-7" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;fontSize=14;strokeColor=#d79b00;verticalAlign=top;" value="&lt;font style=&quot;font-size: 18px; background-color: rgb(0, 255, 255);&quot;&gt;VMware&lt;/font&gt;" vertex="1">
+          <mxGeometry height="410" width="770" x="930" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-8" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Dimension Server&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="1130" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-9" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Nakivo-Backup&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="1470" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="AwSrjx8YlKTR6wEoPIHA-10" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Sangfor Server&lt;br&gt;Linux Server&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="1130" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="qDSR5p7A1E5QAb7AT74y-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#00CCCC;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.servers.monitoring_sql_reporting_services;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Witness_VM&lt;br&gt;for Nutanix&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="1470" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dTm3QpPuaJ5fTkP8tR8Q-0" parent="oInioTeXA1Uq_Kyx9yzp-1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;fontSize=14;strokeColor=#d6b656;verticalAlign=top;" value="&lt;font style=&quot;background-color: rgb(204, 255, 204); font-size: 18px;&quot;&gt;VM Player&lt;/font&gt;" vertex="1">
+          <mxGeometry height="200" width="770" x="930" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="sFqlNK-xNZif1BaUsr-r-1" parent="oInioTeXA1Uq_Kyx9yzp-1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.workstation_pc;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;SBK019&lt;/span&gt;&lt;br&gt;Windows 7&lt;br&gt;VMWare Player&lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="30" x="1290" y="1066.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
